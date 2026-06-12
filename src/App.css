@@ -1,0 +1,97 @@
+.app-container{
+  display: flex;
+  justify-content: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 50px 20px;
+}
+
+.card-dicionario{
+  background-color: white;
+  box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 40px;
+  width: 100%;
+  max-width: 600px;
+}
+
+h1{
+  text-align: center;
+  margin-top: 0;
+}
+
+/* Visual dos Cartões de Palavras */
+.cartao-palavra {
+  background: #f8fafc;
+  border-left: 5px solid #3b82f6; /* Bordinha azul estilosa na esquerda */
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.cartao-palavra h2 { margin: 0 0 5px 0; color: #0f172a; }
+.classe-gramatical { font-size: 0.9rem; color: #64748b; font-style: italic; }
+.significado { margin: 15px 0 0 0; color: #334155; line-height: 1.5; }
+
+/* Deixando Input e Botão alinhados lado a lado */
+.area-busca {
+  display: flex;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.input-busca {
+  flex: 1; /* Faz o input ocupar o máximo de espaço possível */
+  padding: 15px;
+  font-size: 1.2rem;
+  border: 2px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+.input-busca:focus {
+  border-color: #3b82f6;
+  outline: none;
+}
+
+.btn-busca {
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0 20px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-busca:hover {
+  background-color: #2563eb;
+}
+
+/* Visual do Cartão quando a palavra é encontrada */
+.cartao-palavra {
+  background: #f8fafc;
+  border-left: 5px solid #3b82f6;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 4px;
+}
+
+.cartao-palavra h2 { margin: 0 0 5px 0; color: #0f172a; }
+.classe-gramatical { font-size: 0.9rem; color: #64748b; font-style: italic; }
+.significado { margin: 15px 0 0 0; color: #334155; line-height: 1.5; }
+
+/* Mensagem de Erro */
+.mensagem-vazia {
+  text-align: center;
+  color: #ef4444; 
+  font-weight: bold;
+  padding: 20px;
+  background-color: #fef2f2;
+  border-radius: 8px;
+  border: 1px dashed #fca5a5;
+}
